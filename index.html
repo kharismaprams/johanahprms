@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Hana Prams — Content Creator & Digital Hustler</title>
+<meta name="description" content="Johanah 'Hana' Prams — TikTok food affiliate creator, mobile video editor, dan data management enthusiast. Portfolio, jasa, dan kolaborasi.">
+<meta property="og:title" content="Hana Prams — Content Creator">
+<meta property="og:description" content="Food affiliate creator on TikTok. Editing, data, and everything in between.">
+<meta property="og:image" content="assets/hana.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#131009;
+  --bg2:#1c1710;
+  --cream:#f5efe4;
+  --tan:#d9b98f;
+  --orange:#ff6b35;
+  --coral:#ff8a5c;
+  --dark:#0d0a06;
+  --card:#211b12;
+  --radius:22px;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  color:var(--cream);
+  font-family:'Space Grotesk',system-ui,sans-serif;
+  overflow-x:hidden;
+  cursor:default;
+}
+::selection{background:var(--orange);color:var(--dark)}
+/* noise overlay */
+body::after{
+  content:"";position:fixed;inset:0;z-index:999;pointer-events:none;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+h1,h2,h3,.display{font-family:'Anton',sans-serif;letter-spacing:.5px;text-transform:uppercase}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+section{padding:72px 20px;position:relative}
+.wrap{max-width:640px;margin:0 auto}
+@media(min-width:900px){.wrap{max-width:1080px}}
+
+/* ===== NAV ===== */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  display:flex;justify-content:space-between;align-items:center;
+  padding:14px 20px;
+  background:linear-gradient(180deg,rgba(13,10,6,.92),rgba(13,10,6,0));
+  backdrop-filter:blur(2px);
+}
+.logo{font-family:'Anton';font-size:1.15rem;letter-spacing:1px}
+.logo b{color:var(--orange)}
+.burger{
+  width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(245,239,228,.25);
+  background:rgba(33,27,18,.7);display:grid;place-items:center;cursor:pointer;
+  transition:transform .3s cubic-bezier(.34,1.56,.64,1);
+}
+.burger:hover{transform:scale(1.1) rotate(90deg)}
+.burger span{width:18px;height:2px;background:var(--cream);position:relative;display:block}
+.burger span::before,.burger span::after{content:"";position:absolute;width:18px;height:2px;background:var(--cream);left:0}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.menu-overlay{
+  position:fixed;inset:0;z-index:99;background:var(--dark);
+  display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;
+  clip-path:circle(0 at calc(100% - 40px) 40px);transition:clip-path .55s cubic-bezier(.76,0,.24,1);
+}
+.menu-overlay.open{clip-path:circle(140% at calc(100% - 40px) 40px)}
+.menu-overlay a{font-family:'Anton';font-size:clamp(2rem,9vw,3.5rem);opacity:.85;transition:.3s}
+.menu-overlay a:hover{opacity:1;color:var(--orange);transform:translateX(8px)}
+.menu-overlay .tag{margin-top:24px;font-size:.85rem;color:var(--tan);letter-spacing:2px}
+
+/* ===== HERO ===== */
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:90px;overflow:hidden}
+.hero-grid{display:flex;flex-direction:column;gap:32px;align-items:center}
+@media(min-width:900px){.hero-grid{flex-direction:row;gap:60px;justify-content:space-between}}
+.hero-copy{order:2;text-align:center}
+@media(min-width:900px){.hero-copy{order:1;text-align:left;flex:1}}
+.kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  border:1px solid rgba(255,107,53,.5);color:var(--coral);
+  padding:6px 14px;border-radius:99px;font-size:.75rem;letter-spacing:2px;text-transform:uppercase;
+  animation:pulse-border 2.5s infinite;
+}
+@keyframes pulse-border{0%,100%{box-shadow:0 0 0 0 rgba(255,107,53,.35)}50%{box-shadow:0 0 0 8px rgba(255,107,53,0)}}
+.hero h1{
+  font-size:clamp(3rem,13vw,6.5rem);line-height:.95;margin:18px 0 10px;
+}
+.hero h1 .stroke{
+  color:transparent;-webkit-text-stroke:2px var(--cream);
+}
+.hero h1 .grad{
+  background:linear-gradient(92deg,var(--orange),#ffc24b,var(--coral));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero .sub{color:var(--tan);font-size:1.05rem;max-width:34ch;margin:14px auto 0}
+@media(min-width:900px){.hero .sub{margin-left:0}}
+.cta-row{display:flex;gap:12px;margin-top:26px;justify-content:center;flex-wrap:wrap}
+@media(min-width:900px){.cta-row{justify-content:flex-start}}
+.btn{
+  padding:14px 26px;border-radius:99px;font-weight:700;font-size:.95rem;
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+  display:inline-flex;align-items:center;gap:8px;border:1.5px solid transparent;
+}
+.btn:active{transform:scale(.95)}
+.btn-primary{background:var(--orange);color:var(--dark);box-shadow:0 8px 30px rgba(255,107,53,.35)}
+.btn-primary:hover{transform:translateY(-3px) scale(1.02)}
+.btn-ghost{border-color:rgba(245,239,228,.3);color:var(--cream)}
+.btn-ghost:hover{border-color:var(--orange);color:var(--orange);transform:translateY(-3px)}
+.scroll-hint{margin-top:40px;font-size:.75rem;letter-spacing:3px;color:rgba(217,185,143,.6);animation:bob 2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+
+/* photo card */
+.hero-photo{order:1;position:relative;perspective:900px}
+@media(min-width:900px){.hero-photo{order:2}}
+.photo-frame{
+  width:min(74vw,340px);aspect-ratio:828/1472;border-radius:28px;position:relative;
+  transform-style:preserve-3d;transition:transform .15s ease-out;
+  box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 1px rgba(245,239,228,.08);
+  overflow:hidden;background:var(--card);
+}
+.photo-frame img{width:100%;height:100%;object-fit:cover;transition:filter .6s}
+.photo-frame::before{
+  content:"";position:absolute;inset:0;z-index:2;pointer-events:none;
+  background:radial-gradient(circle at var(--gx,50%) var(--gy,30%),rgba(255,255,255,.16),transparent 42%);
+}
+.photo-frame.vibe1 img{filter:saturate(1.25) contrast(1.05)}
+.photo-frame.vibe2 img{filter:grayscale(1) contrast(1.15)}
+.photo-frame.vibe3 img{filter:hue-rotate(-14deg) saturate(1.4) brightness(1.05)}
+.sticker{
+  position:absolute;z-index:3;padding:8px 14px;border-radius:14px;
+  font-family:'Anton';font-size:.8rem;letter-spacing:1px;
+  box-shadow:0 10px 24px rgba(0,0,0,.4);white-space:nowrap;
+  animation:floaty 4s ease-in-out infinite;
+}
+.sticker.s1{background:#ffc24b;color:#3a2500;top:6%;left:-16%;transform:rotate(-8deg)}
+.sticker.s2{background:var(--orange);color:#fff;top:34%;right:-20%;transform:rotate(6deg);animation-delay:.8s}
+.sticker.s3{background:var(--cream);color:#241a0c;bottom:22%;left:-14%;transform:rotate(-5deg);animation-delay:1.6s}
+.sticker.s4{background:#8ecf7f;color:#12290c;bottom:5%;right:-12%;transform:rotate(9deg);animation-delay:2.4s}
+@keyframes floaty{0%,100%{margin-top:0}50%{margin-top:-10px}}
+.tap-tip{margin-top:14px;text-align:center;font-size:.72rem;letter-spacing:2px;color:rgba(217,185,143,.55);text-transform:uppercase}
+
+/* ===== MARQUEE ===== */
+.marquee{overflow:hidden;padding:18px 0;background:var(--orange);transform:rotate(-1.2deg) scale(1.02);margin:20px 0}
+.marquee-track{display:flex;gap:0;width:max-content;animation:scroll-x 22s linear infinite}
+.marquee span{
+  font-family:'Anton';font-size:1.3rem;color:var(--dark);padding:0 22px;white-space:nowrap;
+}
+@keyframes scroll-x{to{transform:translateX(-50%)}}
+
+/* ===== SECTION HEADERS ===== */
+.sec-head{margin-bottom:36px}
+.sec-head .num{color:var(--orange);font-size:.8rem;letter-spacing:4px}
+.sec-head h2{font-size:clamp(2rem,8vw,3.4rem);line-height:1.05;margin-top:8px}
+.sec-head h2 em{font-style:normal;color:var(--orange)}
+
+/* reveal on scroll */
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,1,.36,1)}
+.reveal.in{opacity:1;transform:translateY(0)}
+
+/* ===== ABOUT ===== */
+.about-card{
+  background:linear-gradient(160deg,var(--card),#181209);
+  border:1px solid rgba(245,239,228,.09);border-radius:var(--radius);
+  padding:30px 24px;position:relative;overflow:hidden;
+}
+.about-card::before{
+  content:"HANA";position:absolute;right:-30px;bottom:-42px;font-family:'Anton';
+  font-size:9rem;color:rgba(255,107,53,.06);pointer-events:none;line-height:1;
+}
+.about-card p{color:rgba(245,239,228,.82);line-height:1.75;margin-bottom:16px;font-size:.98rem}
+.about-card p b{color:var(--coral)}
+.fact-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.chip{
+  border:1px solid rgba(217,185,143,.35);color:var(--tan);border-radius:99px;
+  padding:8px 14px;font-size:.8rem;transition:.3s;cursor:default;
+}
+.chip:hover{background:var(--orange);border-color:var(--orange);color:var(--dark);transform:translateY(-2px) rotate(-1deg)}
+
+/* ===== SERVICES ===== */
+.services-grid{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:900px){.services-grid{grid-template-columns:repeat(2,1fr)}}
+.svc{
+  background:var(--card);border:1px solid rgba(245,239,228,.08);border-radius:var(--radius);
+  padding:28px 24px;position:relative;overflow:hidden;cursor:pointer;
+  transition:transform .35s cubic-bezier(.22,1,.36,1),border-color .35s;
+}
+.svc:hover{transform:translateY(-6px);border-color:rgba(255,107,53,.5)}
+.svc .emoji{font-size:2.2rem;display:block;margin-bottom:14px;transition:transform .35s}
+.svc:hover .emoji{transform:scale(1.25) rotate(-8deg)}
+.svc h3{font-size:1.25rem;margin-bottom:10px;color:var(--cream)}
+.svc p{color:rgba(217,185,143,.85);font-size:.9rem;line-height:1.65}
+.svc .tagline{
+  margin-top:16px;display:inline-block;font-size:.72rem;letter-spacing:2px;text-transform:uppercase;
+  color:var(--orange);border:1px solid rgba(255,107,53,.4);border-radius:99px;padding:6px 12px;
+}
+.svc::after{
+  content:"";position:absolute;top:0;left:-80%;width:60%;height:100%;
+  background:linear-gradient(105deg,transparent,rgba(255,255,255,.06),transparent);
+  transform:skewX(-20deg);transition:left .6s;
+}
+.svc:hover::after{left:130%}
+
+/* ===== STATS ===== */
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(min-width:900px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat{
+  text-align:center;background:linear-gradient(180deg,var(--card),#191309);
+  border:1px solid rgba(245,239,228,.08);border-radius:var(--radius);padding:26px 14px;
+}
+.stat .big{font-family:'Anton';font-size:clamp(1.8rem,6vw,2.6rem);color:var(--orange)}
+.stat .lbl{margin-top:8px;font-size:.78rem;color:var(--tan);letter-spacing:1px;text-transform:uppercase}
+
+/* ===== PORTFOLIO ===== */
+.pf-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(min-width:900px){.pf-grid{grid-template-columns:repeat(3,1fr)}}
+.pf{
+  aspect-ratio:9/16;border-radius:18px;position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#2a2115,#171008);
+  border:1px solid rgba(245,239,228,.08);cursor:pointer;
+  display:flex;flex-direction:column;justify-content:flex-end;padding:16px;
+  transition:transform .35s cubic-bezier(.22,1,.36,1);
+}
+.pf:hover{transform:scale(1.03)}
+.pf .badge{
+  position:absolute;top:12px;left:12px;background:var(--orange);color:var(--dark);
+  font-size:.68rem;font-weight:700;padding:5px 10px;border-radius:99px;letter-spacing:1px;
+}
+.pf .play{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  width:52px;height:52px;border-radius:50%;background:rgba(245,239,228,.12);
+  backdrop-filter:blur(6px);display:grid;place-items:center;transition:.3s;
+}
+.pf:hover .play{background:var(--orange);transform:translate(-50%,-50%) scale(1.1)}
+.pf .play::after{content:"";border-style:solid;border-width:9px 0 9px 15px;border-color:transparent transparent transparent var(--cream);margin-left:4px}
+.pf .ttl{font-weight:700;font-size:.9rem;z-index:2}
+.pf .views{font-size:.75rem;color:var(--tan);z-index:2;margin-top:3px}
+.pf.feat{grid-column:span 2;background:linear-gradient(140deg,rgba(255,107,53,.22),#1a1208 60%)}
+@media(min-width:900px){.pf.feat{grid-column:span 2}}
+
+/* ===== WHY / PROCESS ===== */
+.steps{display:grid;gap:14px}
+.step{
+  display:flex;gap:16px;align-items:flex-start;background:var(--card);
+  border:1px solid rgba(245,239,228,.08);border-radius:var(--radius);padding:22px;
+}
+.step .n{
+  font-family:'Anton';font-size:1.4rem;color:var(--orange);
+  width:46px;height:46px;border-radius:14px;background:rgba(255,107,53,.12);
+  display:grid;place-items:center;flex-shrink:0;
+}
+.step h3{font-size:1.05rem;margin-bottom:6px}
+.step p{color:rgba(217,185,143,.8);font-size:.88rem;line-height:1.6}
+
+/* ===== CTA ===== */
+.cta-final{
+  text-align:center;background:
+    radial-gradient(circle at 50% -20%,rgba(255,107,53,.25),transparent 55%),
+    linear-gradient(180deg,var(--bg2),var(--bg));
+  border-top:1px solid rgba(255,107,53,.2);border-bottom:1px solid rgba(255,107,53,.2);
+}
+.cta-final h2{font-size:clamp(2.2rem,9vw,4rem);line-height:1.02}
+.cta-final p{color:var(--tan);margin:16px auto 0;max-width:40ch}
+.socials{display:flex;gap:12px;justify-content:center;margin-top:30px;flex-wrap:wrap}
+.socials .btn{border:1.5px solid rgba(245,239,228,.2)}
+
+/* ===== FOOTER ===== */
+footer{padding:36px 20px;text-align:center;color:rgba(217,185,143,.5);font-size:.8rem}
+footer b{color:var(--coral)}
+
+/* floating back-to-top */
+.to-top{
+  position:fixed;bottom:22px;right:22px;width:50px;height:50px;border-radius:50%;
+  background:var(--orange);color:var(--dark);font-size:1.3rem;display:grid;place-items:center;
+  z-index:90;box-shadow:0 10px 30px rgba(255,107,53,.4);opacity:0;pointer-events:none;
+  transition:.35s;cursor:pointer;border:none;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-4px)}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="logo">hana<b>.prams</b> ✦</a>
+  <div class="burger" id="burger" aria-label="menu"><span></span></div>
+</nav>
+<div class="menu-overlay" id="menu">
+  <a href="#tentang">Tentang</a>
+  <a href="#jasa">Jasa</a>
+  <a href="#karya">Karya</a>
+  <a href="#proses">Cara Kerja</a>
+  <a href="#kontak">Kontak</a>
+  <div class="tag">— JOHANAH PRAMS PORTFOLIO —</div>
+</div>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="kicker">🍜 Food Affiliate Creator</span>
+      <h1>
+        <span class="stroke">Johanah</span><br>
+        <span class="grad">"Hana"</span> Prams
+      </h1>
+      <p class="sub">Bikin orang laper cuma lewat video 15 detik. Konten kuliner, editing capcut, dan data — semua dari satu HP. ✨</p>
+      <div class="cta-row">
+        <a href="#jasa" class="btn btn-primary">🔥 Lihat Jasa</a>
+        <a href="#kontak" class="btn btn-ghost">Ajak Collab →</a>
+      </div>
+      <div class="scroll-hint">▼ SCROLL BUAT KEPO</div>
+    </div>
+
+    <div class="hero-photo">
+      <div class="photo-frame" id="tilt">
+        <img src="assets/hana.jpg" alt="Johanah Hana Prams" id="heroImg">
+      </div>
+      <div class="sticker s1">🍜 FOOD REVIEW</div>
+      <div class="sticker s2">✂️ CAPCUT PRO</div>
+      <div class="sticker s3">📊 DATA NERD</div>
+      <div class="sticker s4">💼 HUSTLE MODE</div>
+      <div class="tap-tip">✦ tap fotonya buat ganti vibe ✦</div>
+    </div>
+  </div>
+</header>
+
+<!-- MARQUEE -->
+<div class="marquee">
+  <div class="marquee-track" id="mtrack">
+    <span>FOOD AFFILIATE ✦ CAPCUT EDITING ✦ DATA MANAGEMENT ✦ TIKTOK CREATOR ✦ ADMINISTRASI ✦ BISA JUALAN ✦ NO DRAMA FULL KARYA ✦&nbsp;</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="tentang">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="num">01 / KENALAN DULU</div>
+      <h2>Hana tuh <em>siapa</em> sih?</h2>
+    </div>
+    <div class="about-card reveal">
+      <p>Kenalin, <b>Johanah Prams</b> — biasa dipanggil <b>Hana</b>. Content creator yang lagi fokus banget di dunia <b>food affiliate TikTok</b>: review makanan jujur, bikin ngiler, dan konversi jadi keranjang kuning. 🛒</p>
+      <p>Skill editing? Full mobile warrior — <b>CapCut</b> dari cut sampe color grading dikerjain di HP. Ditambah background <b>administrasi perkantoran</b> (angkatan pejuang pandemi, lulus pas zoom meeting 🎓), Hana juga jago <b>data management</b> buat kebutuhan office & keluarga.</p>
+      <p>Dan satu lagi: jiwa <b>pedagang</b> asli. Tau cara ngomong, cara jualan, dan cara bikin orang percaya. Kombinasi langka: kreatif + rapi + persuasif.</p>
+      <div class="fact-chips">
+        <span class="chip">🍜 Food Affiliate TikTok</span>
+        <span class="chip">✂️ Mobile Editing (CapCut)</span>
+        <span class="chip">📊 Data Management</span>
+        <span class="chip">💬 Jago Jualan</span>
+        <span class="chip">🎓 Adm. Perkantoran</span>
+        <span class="chip">📱 Full HP Warrior</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="jasa">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="num">02 / JASA & LAYANAN</div>
+      <h2>Butuh apa? <em>Hana bantuin.</em></h2>
+    </div>
+    <div class="services-grid">
+      <div class="svc reveal">
+        <span class="emoji">🍜</span>
+        <h3>Food Affiliate Content</h3>
+        <p>Video review makanan yang bikin laper + CTA keranjang kuning yang halus. Cocok buat brand F&B yang mau produknya masuk FYP dan laris.</p>
+        <span class="tagline">TikTok • Affiliate • FYP</span>
+      </div>
+      <div class="svc reveal">
+        <span class="emoji">✂️</span>
+        <h3>Video Editing Mobile</h3>
+        <p>Edit konten gaya TikTok/Reels langsung dari CapCut: cut dinamis, transisi, subtitle auto, sound sync. Cepat, murah, hasilnya tetep niat.</p>
+        <span class="tagline">CapCut • Reels • Shorts</span>
+      </div>
+      <div class="svc reveal">
+        <span class="emoji">📊</span>
+        <h3>Data Management Office</h3>
+        <p>Rapiin data keluarga kantor: arsip digital, input data, laporan, sampe spreadsheet yang bikin bos manggut-manggut.</p>
+        <span class="tagline">Admin • Spreadsheet • Arsip</span>
+      </div>
+      <div class="svc reveal">
+        <span class="emoji">💼</span>
+        <h3>Konsul Jualan & Konten</h3>
+        <p>Mau mulai jualan di TikTok tapi bingung mulai dari mana? Hana bantu strategi konten + cara ngomong yang bikin orang checkout.</p>
+        <span class="tagline">Strategi • Copywriting • Closing</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section>
+  <div class="wrap stats">
+    <div class="stat reveal"><div class="big" data-count="100">0</div><div class="lbl">% Niat & Konsisten</div></div>
+    <div class="stat reveal"><div class="big">2-in-1</div><div class="lbl">Kreator + Admin</div></div>
+    <div class="stat reveal"><div class="big">1 HP</div><div class="lbl">Buat Semua Karya</div></div>
+    <div class="stat reveal"><div class="big">24/7</div><div class="lbl">Semangat Hustle</div></div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="karya">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="num">03 / KARYA</div>
+      <h2>Portofolio <em>pilihan</em></h2>
+    </div>
+    <div class="pf-grid">
+      <div class="pf feat reveal">
+        <span class="badge">★ FEATURED</span>
+        <div class="play"></div>
+        <div class="ttl">Review Jujur Kuliner Viral 🌶️</div>
+        <div class="views">Food Affiliate • TikTok</div>
+      </div>
+      <div class="pf reveal">
+        <span class="badge">AFFILIATE</span>
+        <div class="play"></div>
+        <div class="ttl">Hidden Gem Street Food</div>
+        <div class="views">Food Review</div>
+      </div>
+      <div class="pf reveal">
+        <span class="badge">EDITING</span>
+        <div class="play"></div>
+        <div class="ttl">Transisi CapCT Smooth ✨</div>
+        <div class="views">Mobile Edit</div>
+      </div>
+      <div class="pf reveal">
+        <span class="badge">UGC</span>
+        <div class="play"></div>
+        <div class="ttl">Konten Produk F&B</div>
+        <div class="views">Brand Collab</div>
+      </div>
+      <div class="pf reveal">
+        <span class="badge">DATA</span>
+        <div class="play"></div>
+        <div class="ttl">Dashboard Data Office 📊</div>
+        <div class="views">Admin Project</div>
+      </div>
+      <div class="pf reveal">
+        <span class="badge">COMING SOON</span>
+        <div class="play"></div>
+        <div class="ttl">Slot Buat Brand Kamu 👀</div>
+        <div class="views">Booking terbuka</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="proses">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="num">04 / CARA KERJA</div>
+      <h2>Simpel, cepet, <em>no ribet</em></h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="n">1</div>
+        <div><h3>Brief lewat chat 💬</h3><p>Ceritain maunya apa — produk, gaya konten, deadline. Hana dengerin dulu, baru kasih ide.</p></div>
+      </div>
+      <div class="step reveal">
+        <div class="n">2</div>
+        <div><h3>Produksi kilat 🎬</h3><p>Shooting & editing langsung dari HP. Revisi? Santai, dibatesin biar sama-sama enak.</p></div>
+      </div>
+      <div class="step reveal">
+        <div class="n">3</div>
+        <div><h3>Deliver + upload 🚀</h3><p>File dikirim rapi, atau langsung tayang di TikTok lengkap dengan hook, hashtag, dan keranjang kuning.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-final" id="kontak">
+  <div class="wrap reveal">
+    <h2>Gas collab <em style="color:var(--orange);font-style:normal">sama Hana?</em> 🤝</h2>
+    <p>Slot terbatas tiap bulan biar kualitas tetep premium. Chat dulu aja, gratis kok. ✦</p>
+    <div class="socials">
+      <a class="btn btn-primary" href="https://wa.me/6289561941976" target="_blank" rel="noopener">💬 WhatsApp</a>
+      <a class="btn btn-ghost" href="https://tiktok.com/@hanajelajah" target="_blank" rel="noopener">🎵 @hanajelajah</a>
+      <a class="btn btn-ghost" href="https://instagram.com/johanaprms" target="_blank" rel="noopener">📸 @johanaprms</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 <b>Johanah "Hana" Prams</b> — dibuat dengan 💛 penuh cinta
+</footer>
+
+<button class="to-top" id="toTop" aria-label="back to top">↑</button>
+
+<script>
+// ===== menu =====
+const burger=document.getElementById('burger'),menu=document.getElementById('menu');
+burger.addEventListener('click',()=>menu.classList.toggle('open'));
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.classList.remove('open')));
+
+// ===== marquee duplicate for seamless loop =====
+const mt=document.getElementById('mtrack');mt.innerHTML+=mt.innerHTML;
+
+// ===== reveal on scroll =====
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+// ===== photo tilt + spotlight =====
+const frame=document.getElementById('tilt');
+let vibes=['','vibe1','vibe2','vibe3'],vi=0;
+function setSpot(x,y){
+  const r=frame.getBoundingClientRect();
+  const px=((x-r.left)/r.width)*100,py=((y-r.top)/r.height)*100;
+  frame.style.setProperty('--gx',px+'%');frame.style.setProperty('--gy',py+'%');
+}
+frame.addEventListener('pointermove',e=>{
+  setSpot(e.clientX,e.clientY);
+  const r=frame.getBoundingClientRect();
+  const rx=((e.clientY-r.top)/r.height-.5)*-14;
+  const ry=((e.clientX-r.left)/r.width-.5)*14;
+  frame.style.transform=`rotateX(${rx}deg) rotateY(${ry}deg)`;
+});
+frame.addEventListener('pointerleave',()=>{frame.style.transform='rotateX(0) rotateY(0)'});
+frame.addEventListener('click',()=>{
+  frame.classList.remove(vibes[vi]);vi=(vi+1)%vibes.length;
+  if(vibes[vi])frame.classList.add(vibes[vi]);
+});
+// idle sway on mobile
+if(matchMedia('(pointer:coarse)').matches){
+  let t=0;setInterval(()=>{t+=.05;frame.style.transform=`rotateY(${Math.sin(t)*5}deg) rotateX(${Math.cos(t*.7)*3}deg)`},50);
+}
+
+// ===== counters =====
+const cio=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting)return;
+  const el=e.target,target=+el.dataset.count;let cur=0;
+  const step=()=>{cur+=Math.ceil(target/40);if(cur>=target){el.textContent=target}else{el.textContent=cur;requestAnimationFrame(step)}};
+  step();cio.unobserve(el);
+}),{threshold:.6});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+
+// ===== back to top =====
+const tt=document.getElementById('toTop');
+addEventListener('scroll',()=>tt.classList.toggle('show',scrollY>600),{passive:true});
+tt.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>
